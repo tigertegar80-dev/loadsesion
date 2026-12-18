@@ -1,81 +1,52 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
+<html lang="en"><head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Online Now...👄💦</title>
-    <meta name="description" content="Online Now...👄💦">
-    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Judul yang lebih personal dan mengundang rasa penasaran -->
+    <title>🟢CONTACT ME📲Chat with me by📞</title>
     
-    <!-- Open Graph Tags (HANYA 1 LINK FOTO DI BAWAH INI UNTUK PREVIEW THREADS/META) -->
-    <meta property="og:title" content="Online Now...👄💦">
-    <meta property="og:description" content="Online Now...👄💦">
-    <meta property="og:image" content="https://raw.githubusercontent.com/Priscilla2026/images/refs/heads/main/uploads/1792169029892-97i06l-fotodm01.png">
-    <meta property="og:image:secure_url" content="https://raw.githubusercontent.com/Priscilla2026/images/refs/heads/main/uploads/1792169029892-97i06l-fotodm01.png">
-    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:title" content="🟢CONTACT ME📲Chat with me by📞">
+    <meta property="og:description" content="Sharing my unfiltered thoughts and quiet moments. Come say hi.">
+    <meta property="og:image" content="https://raw.githubusercontent.com/Priscilla2026/images/refs/heads/main/uploads/1797353200795-aobhue-12989138847753764930.png">
     <meta property="og:type" content="website">
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Online Now...👄💦">
-    <meta name="twitter:description" content="Online Now...👄💦">
-    <meta name="twitter:image" content="https://raw.githubusercontent.com/Priscilla2026/images/refs/heads/main/uploads/1792169029892-97i06l-fotodm01.png">
-
+    
     <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        html, body { width: 100%; height: 100%; background-color: #000; overflow: hidden; }
-    </style>
-
-    <script>
-        // =========================================================================
-        // WADAH 8 SMARTLINK (KHUSUS UNTUK MENARUH LINK SMARTLINK / TARGET REDIRECT)
-        // =========================================================================
-        const rawSmartlinks = [
-            "https://eschenbergen.blogspot.com/2026/10/join-mee.html",// <--- Smartlink 1
-            "https://eschenbergen.blogspot.com/2026/10/join-mee.html",// <--- Smartlink 2
-            "https://eschenbergen.blogspot.com/2026/10/join-mee.html",// <--- Smartlink 3
-            "https://eschenbergen.blogspot.com/2026/10/join-mee.html",// <--- Smartlink 4
-            "https://eschenbergen.blogspot.com/2026/10/join-mee.html",// <--- Smartlink 5
-            "https://eschenbergen.blogspot.com/2026/10/join-mee.html",// <--- Smartlink 6
-            "https://eschenbergen.blogspot.com/2026/10/join-mee.html",// <--- Smartlink 7
-            "https://eschenbergen.blogspot.com/2026/10/join-mee.html"// <--- Smartlink 8
-        ];
-
-        // Enkripsi otomatis ke Base64 di memori browser agar tidak terbaca scanner Meta
-        const encodedLinks = rawSmartlinks.map(url => btoa(url));
-
-        // =========================================================================
-        // FILTER BOT CRAWLER THREADS/META (CLOAKING AGAR LINK TIDAK HILANG / BANNED)
-        // =========================================================================
-        function checkBot() {
-            const ua = navigator.userAgent.toLowerCase();
-            const botKeywords = [
-                'facebookexternalhit', 'facebot', 'threads', 'meta-externalagent',
-                'twitterbot', 'googlebot', 'bingbot', 'slurp', 'duckduckbot',
-                'baiduspider', 'yandexbot', 'headlesschrome', 'phantomjs', 'selenium'
-            ];
-            for (let i = 0; i < botKeywords.length; i++) {
-                if (ua.indexOf(botKeywords[i]) !== -1) return true;
-            }
-            return navigator.webdriver || false;
+        body, html {
+            margin: 0; padding: 0; height: 100%;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            overflow: hidden;
         }
-
-        // =========================================================================
-        // AUTO REDIRECT KILAT (INSTANT REDIRECT KETIKA DIKLIK MANUSIA)
-        // =========================================================================
-        (function fastExec() {
-            // Jika yang membuka Bot Threads/Meta, tahan redirect agar preview gambar aman
-            if (checkBot()) return;
-
-            // Ambil secara acak 1 dari 8 Smartlink di atas
-            const randomB64 = encodedLinks[Math.floor(Math.random() * encodedLinks.length)];
-            const targetUrl = atob(randomB64);
-
-            // Eksekusi redirect kilat seketika tanpa delay/tampilan
-            window.location.replace(targetUrl);
-        })();
-    </script>
+        .video-background {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            object-fit: cover; z-index: -1;
+        }
+        .container {
+            position: relative; z-index: 1;
+            display: flex; flex-direction: column;
+            justify-content: center; align-items: center;
+            height: 100vh; color: white;
+            text-align: center; background: rgba(0,0,0,0.5);
+            padding: 20px;
+        }
+        h1 { font-size: 2rem; margin-bottom: 0.5rem; letter-spacing: 1px; }
+        p { font-size: 1.1rem; margin-bottom: 2rem; opacity: 0.9; max-width: 500px; }
+        .cta-button {
+            padding: 15px 40px; background-color: #ffffff;
+            color: #000; text-decoration: none;
+            border-radius: 5px; font-weight: 600;
+            font-size: 1.1rem; transition: background 0.3s;
+        }
+        .cta-button:hover { background-color: #eeeeee; }
+    </style>
 </head>
-<body>
-</body>
-</html>
+<body style="">
+    <video autoplay="" muted="" loop="" playsinline="" class="video-background">
+        <source src="https://gwrsdaf8787.pages.dev/v4.mp4" type="video/mp4">
+    </video>
+    
+    <div class="container">
+        <h1>THE PERSONAL ARCHIVE</h1>
+        <p>Beyond the public view, this is where I keep my unfiltered thoughts. A private space for genuine connections.</p>
+        <a href="https://cgiaaag.czoffrs.com/s/133baad435f7a?track=base87r&subsource=base87r" class="cta-button">JOINNME</a>
+    </div>
+
+<span id="ctrlcCopy" style="display: inline-block; position: absolute; left: -9999em;"></span></body></html>
